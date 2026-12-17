@@ -134,6 +134,9 @@ const TEXT = {
   },
   'cta.mac': { ko: 'Mac용 내려받기', en: 'Download for Mac', ja: 'Mac版をダウンロード', pt: 'Baixar para Mac', de: 'Für Mac laden', fr: 'Télécharger pour Mac' },
   'cta.ios': { ko: 'iPhone 앱 · App Store', en: 'iPhone app · App Store', ja: 'iPhoneアプリ · App Store', pt: 'App para iPhone · App Store', de: 'iPhone-App · App Store', fr: 'App iPhone · App Store' },
+  'cta.send': { ko: 'Mac으로 링크 보내기', en: 'Send the link to your Mac', ja: 'Macにリンクを送る', pt: 'Enviar o link ao Mac', de: 'Link an den Mac senden', fr: 'Envoyer le lien au Mac' },
+  'cta.copied': { ko: '링크를 복사했어요', en: 'Link copied', ja: 'リンクをコピーしました', pt: 'Link copiado', de: 'Link kopiert', fr: 'Lien copié' },
+  'mobile.meta': { ko: 'como는 Mac 앱과 iPhone 앱이 짝을 이뤄요. Mac 브라우저에서 getcomo.github.io를 열어 Mac 앱을 받으세요.', en: 'como is a Mac app and an iPhone app working together. Open getcomo.github.io in a browser on your Mac to get the Mac app.', ja: 'comoはMacアプリとiPhoneアプリの組み合わせです。Macのブラウザでgetcomo.github.ioを開いてMac版を入手してください。', pt: 'O como é um app para Mac e um para iPhone que trabalham juntos. Abra getcomo.github.io num navegador do Mac para baixar o app.', de: 'como besteht aus einer Mac-App und einer iPhone-App. Öffne getcomo.github.io im Browser deines Macs, um die Mac-App zu laden.', fr: 'como, c’est une app Mac et une app iPhone qui fonctionnent ensemble. Ouvrez getcomo.github.io dans un navigateur du Mac pour obtenir l’app Mac.' },
   'phone.title': { ko: '이 Mac에 como를 설치하세요', en: 'Install como on this Mac', ja: 'このMacにcomoをインストール', pt: 'Instale o como neste Mac', de: 'Installiere como auf diesem Mac', fr: 'Installez como sur ce Mac' },
   'phone.lead': {
     ko: 'iPhone의 como가 이 Mac과 연결하려면 Mac에도 como가 있어야 해요. 아래 버튼으로 Mac 앱을 받으세요.',
@@ -145,7 +148,7 @@ const TEXT = {
   },
   'steps.1': { ko: '[Mac용 내려받기]를 눌러 como.dmg를 받아요.', en: 'Click Download for Mac to get como.dmg.', ja: '[Mac版をダウンロード]でcomo.dmgを入手します。', pt: 'Clique em Baixar para Mac para obter o como.dmg.', de: 'Klicke auf „Für Mac laden“, um como.dmg zu laden.', fr: 'Cliquez sur Télécharger pour Mac pour obtenir como.dmg.' },
   'steps.2': { ko: 'como.dmg를 열고 como를 응용 프로그램 폴더로 끌어다 놓아요.', en: 'Open como.dmg and drag como into Applications.', ja: 'como.dmgを開き、comoをアプリケーションフォルダへドラッグします。', pt: 'Abra o como.dmg e arraste o como para Aplicativos.', de: 'Öffne como.dmg und zieh como in „Programme“.', fr: 'Ouvrez como.dmg et faites glisser como dans Applications.' },
-  'steps.3': { ko: 'como를 열면 iPhone 화면에 이 Mac이 나타나요. 누르고, Mac에 뜬 숫자 6자리를 입력하면 끝이에요.', en: 'Open como, and this Mac appears on your iPhone. Tap it and type the 6 digits shown on the Mac.', ja: 'comoを開くとiPhoneにこのMacが表示されます。タップして、Macに出る6桁の数字を入力すれば完了です。', pt: 'Abra o como e este Mac aparece no iPhone. Toque nele e digite os 6 dígitos mostrados no Mac.', de: 'Öffne como, dann erscheint dieser Mac auf deinem iPhone. Tippe ihn an und gib die 6 Ziffern vom Mac ein.', fr: 'Ouvrez como : ce Mac apparaît sur votre iPhone. Touchez-le et saisissez les 6 chiffres affichés sur le Mac.' },
+  'steps.3': { ko: 'como를 열면 첫 화면에 코드가 떠요. iPhone como의 [코드 스캔]으로 찍고, Mac에 뜬 숫자 6자리를 입력하면 끝이에요.', en: 'Open como and a code is on its first screen. Scan it with [Scan code] in como on your iPhone, then type the 6 digits shown on the Mac.', ja: 'comoを開くと最初の画面にコードが出ます。iPhoneのcomoの[コードをスキャン]で読み取り、Macに出る6桁の数字を入力すれば完了です。', pt: 'Abra o como e um código aparece na primeira tela. Escaneie com [Escanear código] no como do iPhone e digite os 6 dígitos mostrados no Mac.', de: 'Öffne como – auf dem ersten Bildschirm steht ein Code. Scanne ihn mit [Code scannen] in como auf dem iPhone und gib die 6 Ziffern vom Mac ein.', fr: 'Ouvrez como : un code s’affiche sur le premier écran. Scannez-le avec [Scanner le code] dans como sur l’iPhone, puis saisissez les 6 chiffres affichés sur le Mac.' },
   'hero.meta': {
     ko: '무료 · Apple Silicon Mac(macOS 13 이상) · iPhone(iOS 16.4 이상)',
     en: 'Free · Apple silicon Mac (macOS 13 or later) · iPhone (iOS 16.4 or later)',
@@ -196,12 +199,12 @@ const TEXT = {
   },
   'f5.t': { ko: '서버 없이, 종단 간 암호화', en: 'No servers, end-to-end encrypted', ja: 'サーバーなし、エンドツーエンド暗号化', pt: 'Sem servidores, com criptografia de ponta a ponta', de: 'Keine Server, Ende-zu-Ende-verschlüsselt', fr: 'Sans serveur, chiffré de bout en bout' },
   'f5.d': {
-    ko: '폰과 Mac 사이는 종단 간 암호화돼요. 밖에서 쓸 때도 내 Cloudflare 계정의 중계만 거쳐요. 우리는 내 대화를 볼 수 없어요.',
-    en: "Everything between your phone and Mac is end-to-end encrypted. Away from home it only passes through a relay in your own Cloudflare account. We can't see your conversations.",
-    ja: 'スマホとMacの間はエンドツーエンドで暗号化されます。外出先でも、あなた自身のCloudflareアカウントの中継だけを通ります。私たちはあなたの会話を見られません。',
-    pt: 'Tudo entre o celular e o Mac tem criptografia de ponta a ponta. Fora de casa, passa só por um relay na sua própria conta da Cloudflare. Nós não vemos suas conversas.',
-    de: 'Alles zwischen Handy und Mac ist Ende-zu-Ende-verschlüsselt. Unterwegs läuft es nur über ein Relay in deinem eigenen Cloudflare-Konto. Wir können deine Unterhaltungen nicht sehen.',
-    fr: "Tout ce qui passe entre le téléphone et le Mac est chiffré de bout en bout. À l'extérieur, cela ne transite que par un relais sur votre propre compte Cloudflare. Nous ne voyons pas vos conversations.",
+    ko: '폰과 Mac 사이는 종단 간 암호화돼요. 밖에서는 내 Tailscale 네트워크로 바로 이어져요. 우리는 내 대화를 볼 수 없어요.',
+    en: "Everything between your phone and Mac is end-to-end encrypted. Away from home it goes straight over your own Tailscale network. We can't see your conversations.",
+    ja: 'スマホとMacの間はエンドツーエンドで暗号化されます。外出先では自分のTailscaleネットワークで直接つながります。私たちはあなたの会話を見られません。',
+    pt: 'Tudo entre o celular e o Mac tem criptografia de ponta a ponta. Fora de casa, vai direto pela sua própria rede Tailscale. Nós não vemos suas conversas.',
+    de: 'Alles zwischen Handy und Mac ist Ende-zu-Ende-verschlüsselt. Unterwegs geht es direkt über dein eigenes Tailscale-Netz. Wir können deine Unterhaltungen nicht sehen.',
+    fr: "Tout ce qui passe entre le téléphone et le Mac est chiffré de bout en bout. À l'extérieur, cela passe directement par votre propre réseau Tailscale. Nous ne voyons pas vos conversations.",
   },
   'f6.t': { ko: '6개 언어', en: 'Six languages', ja: '6言語', pt: 'Seis idiomas', de: 'Sechs Sprachen', fr: 'Six langues' },
   'f6.d': { ko: '한국어, English, 日本語, Português, Deutsch, Français', en: '한국어, English, 日本語, Português, Deutsch, Français', ja: '한국어, English, 日本語, Português, Deutsch, Français', pt: '한국어, English, 日本語, Português, Deutsch, Français', de: '한국어, English, 日本語, Português, Deutsch, Français', fr: '한국어, English, 日本語, Português, Deutsch, Français' },
@@ -242,12 +245,12 @@ const TEXT = {
   },
   'q4': { ko: '집 밖에서도 돼요?', en: 'Does it work away from home?', ja: '外出先でも使えますか?', pt: 'Funciona fora de casa?', de: 'Klappt es auch unterwegs?', fr: "Ça marche à l'extérieur ?" },
   'a4': {
-    ko: '네. 무료 Cloudflare 계정에 1분이면 내 중계 서버를 올려서 LTE에서도 써요.',
-    en: 'Yes. In about a minute, como puts your own relay on a free Cloudflare account, so it works over cellular too.',
-    ja: 'はい。無料のCloudflareアカウントに約1分で自分専用の中継サーバーを置けるので、モバイル通信でも使えます。',
-    pt: 'Sim. Em cerca de um minuto, o como cria seu próprio relay numa conta grátis da Cloudflare, e funciona também na rede móvel.',
-    de: 'Ja. In etwa einer Minute richtet como dein eigenes Relay auf einem kostenlosen Cloudflare-Konto ein – dann klappt es auch im Mobilfunknetz.',
-    fr: 'Oui. En une minute environ, como installe votre propre relais sur un compte Cloudflare gratuit, et ça marche aussi en réseau mobile.',
+    ko: '네. Mac과 iPhone에 Tailscale(무료)을 켜 두면 LTE에서도 바로 이어져요.',
+    en: 'Yes. Turn on Tailscale (free) on your Mac and iPhone, and it connects over cellular too.',
+    ja: 'はい。MacとiPhoneでTailscale(無料)をオンにしておけば、モバイル通信でもつながります。',
+    pt: 'Sim. Ative o Tailscale (grátis) no Mac e no iPhone e ele conecta também pela rede móvel.',
+    de: 'Ja. Schalte Tailscale (kostenlos) auf Mac und iPhone ein, dann verbindet es sich auch im Mobilfunknetz.',
+    fr: 'Oui. Activez Tailscale (gratuit) sur le Mac et l’iPhone, et ça se connecte aussi en réseau mobile.',
   },
 
   'foot.privacy': { ko: '개인정보 처리방침', en: 'Privacy policy', ja: 'プライバシーポリシー', pt: 'Política de privacidade', de: 'Datenschutz', fr: 'Politique de confidentialité' },
@@ -283,6 +286,24 @@ document.getElementById('mac').href = MAC_DMG;
 // A Mac visitor sent here by the iPhone app: the iPhone button would read as the Mac download, so it goes.
 const FROM_PHONE = new URLSearchParams(location.search).get('from') === 'phone' && !/iPhone|iPad|Android/.test(navigator.userAgent);
 if (FROM_PHONE) { document.getElementById('ios').hidden = true; document.getElementById('steps').hidden = false; }
+// On a phone the dmg is no use: the App Store comes first, and the Mac button sends the Mac its link instead.
+const ON_PHONE = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+if (ON_PHONE) {
+  const mac = document.getElementById('mac'), ios = document.getElementById('ios');
+  ios.classList.replace('secondary', 'primary');
+  mac.classList.replace('primary', 'secondary');
+  mac.parentElement.insertBefore(ios, mac);
+  mac.querySelector('span').dataset.t = 'cta.send';
+  document.querySelector('.meta').dataset.t = 'mobile.meta';
+  mac.removeAttribute('href');
+  mac.setAttribute('role', 'button');
+  mac.addEventListener('click', async (e) => {
+    e.preventDefault();
+    const url = `${location.origin}/?from=phone`;
+    try { if (navigator.share) { await navigator.share({ title: 'como', url }); return; } } catch (err) { if (err?.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(url); const t = mac.querySelector('span'); const lang = document.documentElement.lang; t.textContent = TEXT['cta.copied'][lang] ?? TEXT['cta.copied'].en; } catch { /* nothing more to offer */ }
+  });
+}
 document.getElementById('lang').addEventListener('change', (e) => {
   const lang = e.target.value;
   const url = new URL(location.href);
